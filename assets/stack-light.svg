@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="40" viewBox="0 0 840 40" role="img" aria-label="Tech stack: Astro 7, TypeScript, Vanilla CSS, Node.js, Cloudflare, Nginx, Playwright, Git">
+  <g font-family="Segoe UI, PingFang SC, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">
+    <rect x="0" y="4" width="84" height="32" rx="16" fill="#e5ecdf" stroke="#ccd9c6"/>
+    <text x="42" y="24.5" fill="#294334">Astro 7</text>
+    <rect x="94" y="4" width="106" height="32" rx="16" fill="#e5ecdf" stroke="#ccd9c6"/>
+    <text x="147" y="24.5" fill="#294334">TypeScript</text>
+    <rect x="210" y="4" width="106" height="32" rx="16" fill="#e5ecdf" stroke="#ccd9c6"/>
+    <text x="263" y="24.5" fill="#294334">Vanilla CSS</text>
+    <rect x="326" y="4" width="86" height="32" rx="16" fill="#e5ecdf" stroke="#ccd9c6"/>
+    <text x="369" y="24.5" fill="#294334">Node.js</text>
+    <rect x="422" y="4" width="104" height="32" rx="16" fill="#e5ecdf" stroke="#ccd9c6"/>
+    <text x="474" y="24.5" fill="#294334">Cloudflare</text>
+    <rect x="536" y="4" width="80" height="32" rx="16" fill="#e5ecdf" stroke="#ccd9c6"/>
+    <text x="576" y="24.5" fill="#294334">Nginx</text>
+    <rect x="626" y="4" width="104" height="32" rx="16" fill="#e5ecdf" stroke="#ccd9c6"/>
+    <text x="678" y="24.5" fill="#294334">Playwright</text>
+    <rect x="740" y="4" width="64" height="32" rx="16" fill="#e5ecdf" stroke="#ccd9c6"/>
+    <text x="772" y="24.5" fill="#294334">Git</text>
+  </g>
+</svg>
